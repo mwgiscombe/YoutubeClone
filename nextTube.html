@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextTube</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&family=Bubblegum+Sans&family=Bungee&family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Kablammo&family=Lora:ital,wght@0,400..700;1,400..700&family=Luckiest+Guy&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel ="stylesheet" href="nextTubeStyles.css">
+</head>
+<body>
+<!--NAVBAR-->
+<nav class="px-2 navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+    <div class="container-fluid d-flex flex-lg-row flex-column">
+      <h2 class="navbar-brand" id="logo">NextTube</h2>
+      
+      
+      <form class="d-flex flex-lg-row flex-column col-lg-6 col-12 searchBar_container" role="search">
+        <div class="m-lg-0 m-2 d-flex search-wrapper position-relative col-lg-10 col-12">
+          <span class="search-icon position-absolute top-50 start0 translate-middle-y ms-3">🔍</span>
+        <input class="form-control me-2 rounded-pill" id="searchBar" type="search" placeholder="Search" aria-label="Search"/>
+        
+        </div>
+        
+        <button class="btn btn-outline-success" onclick="search()" type="button" id="searchbutton">Search</button>
+      </form>
+      <div class="form-check form-switch m-lg-0 m-2">
+        <input class="form-check-input" type="checkbox" id="flexSwitchCheckDefault">
+        <label class="form-check-label text-white" id="currentTheme" for="flexSwitchCheckDefault"><small>Dark Theme</small>
+          
+        </label>
+      </div>
+      
+    </div>
+</nav>
+
+<div class="container-fluid">
+  <!--SEARCH BAR-->
+  <div class="row d-flex">
+    <div class="col-lg-9 col-12 d-flex flex-column flex-lg-row inspiration mx-auto mt-2 gap-2">
+      <p>Search:</p>
+      <select id="animals" class="form-select form-select-sm" aria-label="Small select example">
+      <option value="default">Animals</option>
+      <option value="cute-cats">Cute Cats</option>
+      <option value="funny-dogs">Funny Dogs</option>
+      <option value="wildlife-documentary">Wildlife Documentary</option>
+      <option value="exotic-birds">Exotic Birds</option>
+      <option value="aquarium-fish">Aquarium Fish</option>
+      <option value="zoo-animals">Zoo Animals</option>
+      <option value="baby-animals">Baby Animals</option>
+      <option value="animal-rescue">Animal Rescue</option>
+      <option value="farm-animals">Farm Animals</option>
+      <option value="ocean-life">Ocean Life</option>
+      <option value="big-cats">Big Cats</option>
+      <option value="animal-compilations">Animal Compilations</option>
+      <option value="reptiles">Reptiles</option>
+      <option value="insects">Insects</option>
+      <option value="animal-training">Animal Training</option>
+      <option value="parrots-talking">Parrots Talking</option>
+      <option value="horse-riding">Horse Riding</option>
+      <option value="penguins">Penguins</option>
+      <option value="animal-facts">Animal Facts</option>
+      <option value="wildlife-safari">Wildlife Safari</option>
+    </select>
+
+
+    <select class="form-select form-select-sm" aria-label="Small select example" id="tech">
+      <option value="default">Tech</option>
+      <option value="latest-smartphones">Latest Smartphones</option>
+      <option value="laptop-reviews">Laptop Reviews</option>
+      <option value="gaming-pcs">Gaming PCs</option>
+      <option value="ai-technology">AI Technology</option>
+      <option value="robotics">Robotics</option>
+      <option value="coding-tutorials">Coding Tutorials</option>
+      <option value="web-development">Web Development</option>
+      <option value="mobile-app-development">Mobile App Development</option>
+      <option value="cloud-computing">Cloud Computing</option>
+      <option value="cybersecurity">Cybersecurity</option>
+      <option value="blockchain">Blockchain</option>
+      <option value="virtual-reality">Virtual Reality</option>
+      <option value="augmented-reality">Augmented Reality</option>
+      <option value="tech-reviews">Tech Reviews</option>
+      <option value="smart-home-devices">Smart Home Devices</option>
+      <option value="wearable-tech">Wearable Tech</option>
+      <option value="electric-cars">Electric Cars</option>
+      <option value="space-technology">Space Technology</option>
+      <option value="drones">Drones</option>
+      <option value="future-tech">Future Tech</option>
+
+    </select>
+
+
+    <select class="form-select form-select-sm" aria-label="Small select example" id="currentevents">
+    <option value="default">Current Events</option>
+    <option value="us-politics">US Politics</option>
+    <option value="global-economy">Global Economy</option>
+    <option value="climate-change">Climate Change</option>
+    <option value="world-news">World News</option>
+    <option value="breaking-news">Breaking News</option>
+    <option value="technology-news">Technology News</option>
+    <option value="health-updates">Health Updates</option>
+    <option value="sports-highlights">Sports Highlights</option>
+    <option value="entertainment-news">Entertainment News</option>
+    <option value="business-news">Business News</option>
+    <option value="international-conflicts">International Conflicts</option>
+    <option value="elections-2025">Elections 2025</option>
+    <option value="stock-market-news">Stock Market News</option>
+    <option value="science-discoveries">Science Discoveries</option>
+    <option value="space-exploration">Space Exploration</option>
+    <option value="social-issues">Social Issues</option>
+    <option value="environmental-news">Environmental News</option>
+    <option value="education-news">Education News</option>
+    <option value="travel-updates">Travel Updates</option>
+    <option value="cultural-events">Cultural Events</option>
+
+  </select>
+
+  <select id="enter" class="form-select form-select-sm" aria-label="Small select example">
+    <option value="default">Entertainment</option>
+    <option value="movie-trailers">Movie Trailers</option>
+<option value="tv-show-clips">TV Show Clips</option>
+<option value="celebrity-interviews">Celebrity Interviews</option>
+<option value="music-videos">Music Videos</option>
+<option value="concert-live">Concert Live</option>
+<option value="standup-comedy">Standup Comedy</option>
+<option value="funny-sketches">Funny Sketches</option>
+<option value="behind-the-scenes">Behind the Scenes</option>
+<option value="red-carpet-events">Red Carpet Events</option>
+<option value="award-shows">Award Shows</option>
+<option value="dance-performances">Dance Performances</option>
+<option value="broadway-musicals">Broadway Musicals</option>
+<option value="celebrity-news">Celebrity News</option>
+<option value="movie-reviews">Movie Reviews</option>
+<option value="tv-series-reviews">TV Series Reviews</option>
+<option value="animation-shorts">Animation Shorts</option>
+<option value="viral-entertainment">Viral Entertainment</option>
+<option value="pop-culture">Pop Culture</option>
+<option value="entertainment-documentaries">Entertainment Documentaries</option>
+<option value="behind-the-music">Behind the Music</option>
+
+  </select>
+  <select id="health" class="form-select form-select-sm" aria-label="Small select example">
+    <option value="default">Lifestyle and Health</option>
+    <option value="fitness-workouts">Fitness Workouts</option>
+    <option value="healthy-recipes">Healthy Recipes</option>
+    <option value="yoga-meditation">Yoga & Meditation</option>
+    <option value="mental-wellness">Mental Wellness</option>
+    <option value="nutrition-tips">Nutrition Tips</option>
+    <option value="weight-loss">Weight Loss</option>
+    <option value="home-workouts">Home Workouts</option>
+    <option value="travel-vlogs">Travel Vlogs</option>
+    <option value="fashion-trends">Fashion Trends</option>
+    <option value="self-care-routines">Self Care Routines</option>
+    <option value="healthy-living">Healthy Living</option>
+    <option value="stress-relief">Stress Relief</option>
+    <option value="mindfulness">Mindfulness</option>
+    <option value="skin-care">Skin Care</option>
+    <option value="hair-care">Hair Care</option>
+    <option value="healthy-habits">Healthy Habits</option>
+    <option value="outdoor-adventures">Outdoor Adventures</option>
+    <option value="healthy-cooking">Healthy Cooking</option>
+    <option value="productivity-tips">Productivity Tips</option>
+    <option value="wellness-podcasts">Wellness Podcasts</option>
+
+  </select>
+
+  
+</div>
+</div>
+<!--NOTIFICATION POPUP-->
+  <div class="notification rounded shadow" id="myAction">
+    <div class="d-flex justify-content-between flex-row"><img src="https://qmcpy.org/wp-content/uploads/2020/06/qi-bin-w4hbafegiac-unsplash.jpg"> <h5 class="p-2">${text}</h5></div>
+  
+  </div>
+  <div class="row pt-5">
+    <!-- Left side menu -->
+    <div class="col-lg-2 col-12">
+      <div class="d-flex align-items-lg-start align-items-center w-100">
+        <div class="nav flex-column nav-pills me-3 w-lg-80 w-100 align-items-center align-items-lg-start" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+          <button class="nav-link active text-start" id="v-pills-home-tab" data-bs-toggle="pill" data-bs-target="#v-pills-home" type="button" role="tab" aria-controls="v-pills-home" aria-selected="true">Browse Videos</button>
+          <button class="nav-link text-start" id="v-pills-profile-tab" data-bs-toggle="pill" data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile" aria-selected="false">Saved for Later</button>
+          <div class="nav-link text-start" >My Playlists<button type="button" class="btn actionBtn" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-solid fa-square-plus addPlaylist"></i></button></div><hr class="m-0 mb-2 text-white" id="startplaylists">
+          <div id="extraPlaylistsList" class="d-flex flex-column justify-content-end w-50"></div>
+          <button class="nav-link text-start" id="v-pills-messages-tab" data-bs-toggle="pill" data-bs-target="#v-pills-messages" type="button" role="tab" aria-controls="v-pills-messages" aria-selected="false">Liked</button>
+          
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Main content -->
+     
+    <div class="col-lg-10 col-12 align-items-center justify-content-center justify-content-lg-start">
+      
+      <div class="tab-content" id="v-pills-tabContent">
+        <!--VIDEO TAB-->
+        <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab" tabindex="0">
+        
+          <p id="total"></p>
+          <div class="row d-flex flex-row flex-wrap" id="videos-list">
+           
+          </div>
+        </div>
+        <!--SAVED FOR LATER TAB-->
+        <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab" tabindex="0">
+          <h3>Saved for Later</h3>
+          <div class="container-fluid">
+          <div id="savedVideosList" class="d-flex flex-row flex-wrap align-items-center justify-content-center justify-content-lg-start">
+          </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="v-pills-watchlater" role="tabpanel" aria-labelledby="v-pills-watchlater-tab" tabindex="0">
+          <div class="tabHeader d-flex flex-row" id="currentPlaylists"><h3>My Playlists</h3>
+            </div>
+          <div class="row">
+            <div class="col-3 playlistimage rounded shadow-sm mb-3 d-flex align-items-center justify-content-center text-center">
+              <div class="p-2 playlistTitle bg-white rounded shadow-sm opacity-75" id="plt"><h2>PlaylistName</h2><h3>description</h3></div>
+            </div>
+            <div class="col-9 p-2" id="playlistvideos">
+
+            </div>
+
+          </div>
+          
+          
+          
+          <div id="watchLaterList"></div>
+        </div>
+      
+        <div id="extraPlaylists">
+      </div>
+
+        <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab" tabindex="0">
+          <h3>Liked</h3>
+          <div id="likedVideos" class="d-flex flex-row flex-wrap"></div>
+        </div>
+
+        <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab" tabindex="0">
+          <h3>Subscriptions</h3>
+        </div>
+      </div>
+    </div>
+
+    <!--WATCH HISTORY-->
+   
+
+
+  </div>
+</div>
+
+<!--CREATE PLAYLIST MODAL-->
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Create Playlist</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="createPlaylistForm">
+          <div class="mb-3">
+            <label for="playlistName" class="form-label">Playlist Name</label>
+            <input type="text" class="form-control" id="playlistName">
+          </div>
+          <div class="mb-3">
+            <label for="playListDesc" class="form-label">description</label>
+            <input type="text" class="form-control" id="playListDesc">
+          </div>
+          
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal" onclick="createPlaylist()">Save playlist</button>
+        </form>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<!--ADD TO PLAYLIST MODAL-->
+<div class="modal fade" id="addToPlaylist" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Add to Playlist</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="selectPlaylistForm">
+          <select class="form-select" aria-label="Default select example"
+            id="playlistSelect">
+            <option value="default">Select</option>
+          </select>
+          <input type="hidden" id="videoId" name="videoId">
+          <input type="hidden" id="videoTitle" name="videoTitle">
+          <input type="hidden" id="videoChannel" name="videoChannel">
+          <input type="hidden" id="videoThumbnail" name="videothumbnail">
+          <input type="hidden" id="videourl" name="videourl">
+          <button class="btn btn-light mt-2" type="button" onclick="addToPlaylist()" data-bs-dismiss="modal" >Add to Playlist</button>
+        </form><hr>
+        <button onclick="const el=document.getElementById('createPlaylistinside'); el.style.display = (el.style.display==='block' ? 'none' : 'block');"  class="btn btn-dark" type="button">Create New Playlist <i class="fa-solid fa-square-plus addPlaylist"></i></button>
+        <div id="createPlaylistinside" style="display: none;">
+          <form id="createPlaylistForm1">
+            <div class="mb-3">
+              <label for="playlistName" class="form-label">Playlist Name</label>
+              <input type="text" class="form-control" id="playlistName1">
+            </div>
+            <div class="mb-3">
+              <label for="playListDesc" class="form-label">description</label>
+              <input type="text" class="form-control" id="playListDesc1">
+            </div>
+            <div class="d-flex justify-content-between flex-row">
+            <button type="button" class="btn btn-primary" data-bs-dismiss="modal" onclick="createPlaylist()">Save playlist</button><button class="btn btn-light" type="button" data-bs-dismiss="modal" onclick="createPlaylist();addToPlaylist()">Save and Add to Playlist</button></div>
+          </form>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+  <!--SEARCH RESULTS-->
+  <script src="https://www.youtube.com/iframe_api"></script>
+
+  <script src="https://kit.fontawesome.com/648b5b222a.js" crossorigin="anonymous"></script>
+<script src="nextTubeScripts.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>

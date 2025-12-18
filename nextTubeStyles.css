@@ -1,0 +1,30 @@
+body{background-color: #030712 ; font-family: 'Work Sans' !important }
+h1,h2,h3,h4,h5,h6{font-family: Urbanist ;}
+.navLinks i{color: white}
+.search-icon{font-size: 1.2rem; margin-right: }
+#searchBar{padding-left: 50px;}
+.videoCard{border-radius: 5px; overflow: hidden;}
+.dropdown-menu li{cursor: pointer;}
+.playlistimage{overflow: hidden; height: 90vh; background-image: url('https://qmcpy.org/wp-content/uploads/2020/06/qi-bin-w4hbafegiac-unsplash.jpg');}
+.playlistimage img{max-height: 90%;}
+#myAction{display: none ;}
+.notification{position: absolute; bottom: 10px; left: 10px; background-color: #ffe4f0}
+.notification img{height: 50px;}
+
+#logo{ background:linear-gradient(to right, #9333EA, #DB2777);
+    -webkit-background-clip: text;   
+    -webkit-text-fill-color: transparent; font-weight: bold; font-size: 2em; margin: 0 }
+.navbar{background-color: #111827 ;}
+ #searchbutton{background:linear-gradient(to right, #9333EA, #DB2777); border: 0px; color: white; transition: all .3s;}
+#searchbutton:hover{background:linear-gradient(to left, #9333EA, #DB2777); transition: all .3s;}
+
+.nav-pills .nav-link.active{background-color: rgba(0,0,0,0); border: 1px solid #9333EA; color: #DB2777; border-radius: 10px; }
+.nav-link{color: #DB2777}
+.addPlaylist{background:linear-gradient(to right, #9333EA, #DB2777);
+    -webkit-background-clip: text;   
+    -webkit-text-fill-color: transparent; font-size: 1.5em;}
+.inspiration select{height: 30px; background-color: black; color: white; border: 1px solid #DB2777}
+.inspiration select:focus{border: 1px solid green}
+.inspiration p{color: #9333EA; margin: 0}
+
+.videoActions button {font-size: .9em}
