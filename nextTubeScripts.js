@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 })
 
-const API_KEY = `AIzaSyDvvZ2sU16nORC0qXLIoK1oUb9N2ZEek1w`
+const API_KEY = ``
 
 
 
